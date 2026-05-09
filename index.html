@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>ShopX</title>
+
+  <link rel="stylesheet"
+        href="style.css">
+
+</head>
+
+<body>
+
+<!-- LOGIN PAGE -->
+<div id="loginPage"
+     class="center">
+
+  <h2>Login to ShopX</h2>
+
+  <input type="text"
+         id="username"
+         placeholder="Username">
+
+  <input type="password"
+         id="password"
+         placeholder="Password">
+
+  <button onclick="login()">
+    Login
+  </button>
+
+  <p id="loginError"></p>
+
+</div>
+
+<!-- MAIN APP -->
+<div id="app"
+     class="hidden">
+
+  <!-- HEADER -->
+  <header>
+
+    <h1>🛒 ShopX</h1>
+
+    <div class="header-buttons">
+
+      <button onclick="toggleMode()">
+        🌙 Mode
+      </button>
+
+      <button onclick="toggleCart()">
+
+        Cart
+        (<span id="cartCount">0</span>)
+
+      </button>
+
+      <button onclick="openAbout()">
+        About Us
+      </button>
+
+      <button onclick="logout()">
+        Logout
+      </button>
+
+    </div>
+
+  </header>
+
+  <!-- PRODUCTS -->
+  <section class="products"
+           id="products">
+
+  </section>
+
+  <!-- CART -->
+  <section id="cart"
+           class="cart hidden">
+
+    <h2>🛒 Your Cart</h2>
+
+    <div id="cartItems"></div>
+
+    <hr>
+
+    <h3 class="bill">
+
+      Total Bill:
+      ₹<span id="total">0</span>
+
+    </h3>
+
+    <button onclick="checkout()">
+      Checkout
+    </button>
+
+  </section>
+
+</div>
+
+<!-- ABOUT US POPUP -->
+<div id="aboutPopup"
+     class="popup hidden">
+
+  <div class="popup-content">
+
+    <!-- CLOSE BUTTON -->
+    <span class="close-btn"
+          onclick="closeAbout()">
+
+      &times;
+
+    </span>
+
+    <h2>About Us</h2>
+
+    <p class="about-text">
+
+      ShopX is a frontend-based mini
+      e-commerce website developed using
+      HTML, CSS, and JavaScript.
+
+      This project demonstrates shopping cart
+      functionality, login system,
+      dark/light mode, and responsive
+      user interface design.
+
+    </p>
+
+    <!-- TEAM SECTION -->
+    <div class="team-container">
+
+      <!-- YOUR PROFILE -->
+      <div class="team-card">
+
+        <img src="Nishtha.jpg"
+             alt="Your Photo">
+
+        <h3>Nishtha Singla</h3>
+
+        <p>Frontend Developer</p>
+
+        <a href="https://www.linkedin.com/in/nishtha-singla-a86865381?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+           target="_blank">
+
+          LinkedIn Profile
+
+        </a>
+
+      </div>
+
+      <!-- PARTNER PROFILE -->
+      <div class="team-card">
+
+        <img src="Nidhi.jpg"
+             alt="Partner Photo">
+
+        <h3>Nidhi Ohlya</h3>
+
+        <p>Frontend Developer</p>
+
+        <a href="https://www.linkedin.com/in/nidhi-ohlyan
+Nidhi Ohlyan"
+           target="_blank">
+
+          LinkedIn Profile
+
+        </a>
+
+      </div>
+
+      <!-- MENTOR PROFILE -->
+      <div class="team-card">
+
+        <img src="mentor.jpg"
+             alt="Mentor Photo">
+
+        <h3> Mr.Abhishek Thakur</h3>
+
+        <p>Project Mentor</p>
+
+        <a href="https://www.linkedin.com/in/dr-abhishek-thakur-00123321?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+           target="_blank">
+
+          LinkedIn Profile
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
